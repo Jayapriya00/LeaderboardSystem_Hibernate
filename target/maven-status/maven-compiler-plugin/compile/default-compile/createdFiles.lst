@@ -1,0 +1,14 @@
+com\leaderboard\Table.class
+com\leaderboard\Id.class
+com\leaderboard\GeneratedValue.class
+com\leaderboard\HibernateUtil.class
+com\leaderboard\GenerationType.class
+com\leaderboard\Column.class
+com\leaderboard\Entity.class
+com\leaderboard\LeaderboardApp.class
+com\leaderboard\Player.class
+com\leaderboard\Session.class
+com\leaderboard\PlayerDAO.class
+com\leaderboard\Transaction.class
+com\leaderboard\LeaderboardUI$1.class
+com\leaderboard\LeaderboardUI.class
